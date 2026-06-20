@@ -1,0 +1,18 @@
+# Dependency directories
+node_modules/
+
+# Production build directories
+client/dist/
+
+# Local databases and logs
+server/sqlite.db
+*.log
+
+# Environment variables (contains sensitive API keys)
+server/.env
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
